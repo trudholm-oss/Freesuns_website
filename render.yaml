@@ -2,6 +2,7 @@ services:
   - type: web
     name: freesuns-website
     runtime: static
-    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm run build
+    plan: free
+    buildCommand: npm install && npm run build
     staticPublishPath: ./dist
     autoDeployTrigger: commit

@@ -7,16 +7,15 @@ An interactive redesign concept for Freesuns solar roofs.
 Requires Node.js 22 or newer.
 
 ```bash
-corepack enable
-pnpm install
-pnpm run dev
+npm install
+npm run dev
 ```
 
 ## Production build
 
 ```bash
-pnpm run build
-pnpm run preview
+npm run build
+npm run preview
 ```
 
 ## Render deployment
